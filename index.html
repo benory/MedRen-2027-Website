@@ -8,18 +8,24 @@ photo_credit: true
 
 <header class="hero" id="top">
   <div class="nav-surface">
-  <div class="hero-nav">
-    <a class="wordmark" href="#top" aria-label="MedRen Leuven 2027, home">
-      <img class="nav-logo" src="{{ '/images/logo.png' | relative_url }}" alt="MedRen Leuven 2027" width="2014" height="780">
-    </a>
+    <div class="hero-nav">
+      <a class="wordmark" href="#top" aria-label="MedRen Leuven 2027, home">
+        <img class="nav-logo" src="{{ '/images/logo.png' | relative_url }}" alt="MedRen Leuven 2027" width="2100" height="740">
+      </a>
 
-    <nav aria-label="Page sections">
-      <a href="#call-for-papers">Call for papers</a>
-      <a href="#venue">Venue</a>
-      <a href="#dates">Dates</a>
-    </nav>
-  </div>
-
+      <nav aria-label="Page sections">
+        <a href="#call-for-papers">Call for papers</a>
+        <a href="#dates-and-venue">Dates and venue</a>
+        <details class="about-nav">
+          <summary>About</summary>
+          <div class="about-links">
+            <a href="#scientific-committee">Scientific committee</a>
+            <a href="#conference-logo">Conference logo</a>
+            <a href="#partners">Partners and acknowledgements</a>
+          </div>
+        </details>
+      </nav>
+    </div>
   </div>
 
   <div class="hero-photo">
@@ -89,31 +95,81 @@ photo_credit: true
         <h3 id="cfp-contact">Contact</h3>
         <p>Please contact the organisers at <a href="mailto:info-medren2027@kuleuven.be">info-medren2027@kuleuven.be</a>. Questions regarding the abstract submission process, as well as the registration tools, should be sent to the Conference Office at <a href="mailto:medren2027@kuleuven.be">medren2027@kuleuven.be</a>.</p>
       </section>
-      <section class="info-section" id="venue" aria-labelledby="venue-heading">
-        <div>
-          <h2 id="venue-heading">Venue</h2>
-          <p>
-            The conference will take place on the premises of KU Leuven’s
-            Faculty of Arts.
-          </p>
-          <address>
-            Blijde Inkomststraat 21<br>
-            3000 Leuven, Belgium
-          </address>
+
+      <section class="info-section" id="dates-and-venue" aria-labelledby="dates-and-venue-heading">
+        <h2 id="dates-and-venue-heading">Dates and venue</h2>
+        <div class="conference-details">
+          <div id="dates">
+            <h3 id="dates-heading">Dates</h3>
+            <p>The conference runs from Monday, 5 July to Friday, 9 July 2027.</p>
+            <p>The leisurely start on Monday will allow delegates to travel to Leuven that day and avoid potential issues with Rock Werchter (1–4 July 2027).</p>
+          </div>
+          <div id="venue">
+            <h3 id="venue-heading">Venue</h3>
+            <p>The conference will take place at KU Leuven’s Faculty of Arts.</p>
+            <address>
+              Blijde Inkomststraat 21<br>
+              3000 Leuven, Belgium
+            </address>
+          </div>
         </div>
       </section>
 
-      <section class="info-section" id="dates" aria-labelledby="dates-heading">
+      <section class="info-section" id="scientific-committee" aria-labelledby="committee-heading">
+        <h2 id="committee-heading">Scientific committee</h2>
+        <ul class="committee-list" role="list">
+          <li>David J. Burn, KU Leuven</li>
+          <li>Anne-Emmanuelle Ceulemans, UCLouvain</li>
+          <li>Antonio Chemotti, KU Leuven / Alamire Foundation / KBR</li>
+          <li>Marie-Alexis Colin, Université libre de Bruxelles</li>
+          <li>Emilie Corswarem, Université de Liège</li>
+          <li>Bart Demuyt, Alamire Foundation</li>
+          <li>Agnieszka Leszczyńska, Uniwersytet Warszawski</li>
+          <li>Francis Maes, Universiteit Gent</li>
+          <li>Thomas Schmidt, University of Manchester</li>
+          <li>Katelijne Schiltz, Universität Regensburg</li>
+          <li>Adam Whittaker, Royal Birmingham Conservatoire</li>
+        </ul>
+      </section>
+
+      <section class="info-section" id="conference-logo" aria-labelledby="logo-heading">
         <div>
-          <h2 id="dates-heading">Dates and schedule</h2>
-          <p>
-            The conference will have a leisurely start on Monday,
-            5 July 2027, allowing delegates to travel to Leuven that day
-            and avoid potential issues with Rock Werchter (1–4 July 2027).
-          </p>
+          <h2 id="logo-heading">Conference logo</h2>
+          <p>Conceived by Ann Kelders and designed by Bartłomiej Gembicki, the MedRen Leuven 2027 logo features the richly ornamented letter M from the <a href="https://uurl.kbr.be/bib/17503588">KBR manuscript II 845</a>, a copy of the <i>Alphabet of Mary of Burgundy</i>.</p>
+          <p>The original alphabet, now preserved at the Musée du Louvre in Paris, was created around 1480 by Claes Spierinck, a renowned calligrapher and a regular visitor to the Burgundian court. The KBR copy was made in the mid-sixteenth century for Mary of Hungary, a granddaughter of Mary of Burgundy.</p>
+          <p>During MedRen 2027, the manuscript will be on public display at the Royal Library of Belgium (KBR) in Brussels.</p>
+        </div>
+        <img class="logo-detail" src="{{ '/images/logo.png' | relative_url }}" alt="The ornate letter M with a grinning face in spectacles at its centre and a bearded profile on the right" width="727" height="740">
+      </section>
+
+      <section class="info-section" id="partners" aria-labelledby="partners-heading">
+        <h2 id="partners-heading">Partners and acknowledgements</h2>
+        <p>MedRen Leuven 2027 is organised in collaboration with the <a href="https://www.arts.kuleuven.be/musicology/">Department of Musicology at KU Leuven</a>, the <a href="https://www.alamirefoundation.org/en/">Alamire Foundation</a>, and the <a href="https://www.kbr.be/en/">Royal Library of Belgium (KBR)</a>.</p>
+        <p>The conference is made possible through the generous support of the <a href="https://www.fwo.be/en/">Research Foundation – Flanders (FWO)</a> and the <a href="https://www.arts.kuleuven.be/english">Faculty of Arts of KU Leuven</a>.</p>
+        <div class="partner-logos">
+          <a href="https://www.kuleuven.be/english/"><img src="{{ '/images/ku-leuven.png' | relative_url }}" alt="KU Leuven" width="1000" height="357" loading="lazy"></a>
+          <a href="https://www.alamirefoundation.org/en/"><img class="alamire-logo" src="{{ '/images/alamire-foundation.png' | relative_url }}" alt="Alamire Foundation" width="1000" height="296" loading="lazy"></a>
+          <a href="https://www.kbr.be/en/"><img src="{{ '/images/kbr.png' | relative_url }}" alt="KBR" width="1000" height="157" loading="lazy"></a>
+          <a href="https://www.fwo.be/en/"><img src="{{ '/images/fwo-logo.svg' | relative_url }}" alt="FWO" width="1148" height="449" loading="lazy"></a>
         </div>
       </section>
     </div>
 
   </div>
 </main>
+
+<script>
+  const about = document.querySelector('.about-nav');
+  document.addEventListener('click', (event) => {
+    if (!about.contains(event.target) || event.target.closest('a')) about.open = false;
+  });
+  document.addEventListener('focusin', (event) => {
+    if (!about.contains(event.target)) about.open = false;
+  });
+  about.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && about.open) {
+      about.open = false;
+      about.querySelector('summary').focus();
+    }
+  });
+</script>
